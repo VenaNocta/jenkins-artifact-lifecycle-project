@@ -1,0 +1,211 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<linked-hash-map>
+  <entry>
+    <string>2</string>
+    <Tag plugin="workflow-support@1015.v785e5a_b_b_8b_22">
+      <node class="org.jenkinsci.plugins.workflow.graph.FlowStartNode" plugin="workflow-api@1413.v2ff1a_5e720fa_">
+        <parentIds/>
+        <id>2</id>
+      </node>
+      <actions>
+        <wf.a.TimingAction plugin="workflow-api@1413.v2ff1a_5e720fa_">
+          <startTime>1795402233536</startTime>
+        </wf.a.TimingAction>
+      </actions>
+    </Tag>
+  </entry>
+  <entry>
+    <string>3</string>
+    <Tag plugin="workflow-support@1015.v785e5a_b_b_8b_22">
+      <node class="cps.n.StepStartNode" plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+        <parentIds>
+          <string>2</string>
+        </parentIds>
+        <id>3</id>
+        <descriptorId>org.jenkinsci.plugins.workflow.support.steps.ExecutorStep</descriptorId>
+      </node>
+      <actions>
+        <s.a.LogStorageAction/>
+        <cps.a.ArgumentsActionImpl plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+          <arguments>
+            <entry>
+              <string>label</string>
+              <string>linux</string>
+            </entry>
+          </arguments>
+          <sensitiveVariables/>
+          <isUnmodifiedBySanitization>true</isUnmodifiedBySanitization>
+        </cps.a.ArgumentsActionImpl>
+        <wf.a.TimingAction plugin="workflow-api@1413.v2ff1a_5e720fa_">
+          <startTime>1795402233619</startTime>
+        </wf.a.TimingAction>
+        <org.jenkinsci.plugins.isolationctx.dto.IsolationContextAction plugin="isolation-context-plugin@1.0-v0">
+          <builder class="org.jenkinsci.plugins.isolationctx.provider.NodeIsolationCtxProvider$Builder"/>
+          <context class="org.jenkinsci.plugins.isolationctx.LinuxNamespaceContext">
+            <factory>
+              <ctx reference="../.."/>
+            </factory>
+            <containerIdAsPath>jenkins_isolation-test-0</containerIdAsPath>
+            <containerId>jenkins_isolation-test-0</containerId>
+            <processId>-1</processId>
+            <overlayData>
+              <basePath>/var/lib/jenkins/workspace/isolation-test-0@overlay</basePath>
+              <rootPath>/var/lib/jenkins/workspace/isolation-test-0@overlay/rootfs</rootPath>
+              <relWorkspacePath>var/lib/jenkins/workspace/isolation-test-0</relWorkspacePath>
+            </overlayData>
+            <__activeLinks class="tree-map"/>
+          </context>
+        </org.jenkinsci.plugins.isolationctx.dto.IsolationContextAction>
+        <org.jenkinsci.plugins.workflow.support.steps.ExecutorStepExecution_-QueueItemActionImpl plugin="workflow-durable-task-step@1479.v56e587f413a_7">
+          <id>305</id>
+        </org.jenkinsci.plugins.workflow.support.steps.ExecutorStepExecution_-QueueItemActionImpl>
+        <s.a.WorkspaceActionImpl>
+          <node>nspawn-rocky9-01</node>
+          <path>/var/lib/jenkins/workspace/isolation-test-0</path>
+          <labels class="sorted-set">
+            <hudson.model.labels.LabelAtom>java-11</hudson.model.labels.LabelAtom>
+            <hudson.model.labels.LabelAtom>java-17</hudson.model.labels.LabelAtom>
+            <hudson.model.labels.LabelAtom>java-21</hudson.model.labels.LabelAtom>
+            <hudson.model.labels.LabelAtom>java-8</hudson.model.labels.LabelAtom>
+            <hudson.model.labels.LabelAtom>linux</hudson.model.labels.LabelAtom>
+            <hudson.model.labels.LabelAtom>maven</hudson.model.labels.LabelAtom>
+            <hudson.model.labels.LabelAtom>rocky9</hudson.model.labels.LabelAtom>
+            <hudson.model.labels.LabelAtom>x86</hudson.model.labels.LabelAtom>
+          </labels>
+        </s.a.WorkspaceActionImpl>
+      </actions>
+    </Tag>
+  </entry>
+  <entry>
+    <string>4</string>
+    <Tag plugin="workflow-support@1015.v785e5a_b_b_8b_22">
+      <node class="cps.n.StepStartNode" plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+        <parentIds>
+          <string>3</string>
+        </parentIds>
+        <id>4</id>
+        <descriptorId>org.jenkinsci.plugins.workflow.support.steps.ExecutorStep</descriptorId>
+      </node>
+      <actions>
+        <wf.a.BodyInvocationAction plugin="workflow-api@1413.v2ff1a_5e720fa_"/>
+        <wf.a.TimingAction plugin="workflow-api@1413.v2ff1a_5e720fa_">
+          <startTime>1795402233809</startTime>
+        </wf.a.TimingAction>
+      </actions>
+    </Tag>
+  </entry>
+  <entry>
+    <string>5</string>
+    <Tag plugin="workflow-support@1015.v785e5a_b_b_8b_22">
+      <node class="cps.n.StepAtomNode" plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+        <parentIds>
+          <string>4</string>
+        </parentIds>
+        <id>5</id>
+        <descriptorId>org.jenkinsci.plugins.workflow.steps.durable_task.ShellStep</descriptorId>
+      </node>
+      <actions>
+        <cps.a.ArgumentsActionImpl plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+          <arguments>
+            <entry>
+              <string>script</string>
+              <string>ip a</string>
+            </entry>
+          </arguments>
+          <sensitiveVariables/>
+          <isUnmodifiedBySanitization>true</isUnmodifiedBySanitization>
+        </cps.a.ArgumentsActionImpl>
+        <wf.a.TimingAction plugin="workflow-api@1413.v2ff1a_5e720fa_">
+          <startTime>1795402233832</startTime>
+        </wf.a.TimingAction>
+        <s.a.LogStorageAction/>
+      </actions>
+    </Tag>
+  </entry>
+  <entry>
+    <string>6</string>
+    <Tag plugin="workflow-support@1015.v785e5a_b_b_8b_22">
+      <node class="cps.n.StepAtomNode" plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+        <parentIds>
+          <string>5</string>
+        </parentIds>
+        <id>6</id>
+        <descriptorId>org.jenkinsci.plugins.workflow.steps.durable_task.ShellStep</descriptorId>
+      </node>
+      <actions>
+        <cps.a.ArgumentsActionImpl plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+          <arguments>
+            <entry>
+              <string>script</string>
+              <string>findmnt</string>
+            </entry>
+          </arguments>
+          <sensitiveVariables/>
+          <isUnmodifiedBySanitization>true</isUnmodifiedBySanitization>
+        </cps.a.ArgumentsActionImpl>
+        <wf.a.TimingAction plugin="workflow-api@1413.v2ff1a_5e720fa_">
+          <startTime>1795402247150</startTime>
+        </wf.a.TimingAction>
+        <s.a.LogStorageAction/>
+      </actions>
+    </Tag>
+  </entry>
+  <entry>
+    <string>7</string>
+    <Tag plugin="workflow-support@1015.v785e5a_b_b_8b_22">
+      <node class="cps.n.StepEndNode" plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+        <parentIds>
+          <string>6</string>
+        </parentIds>
+        <id>7</id>
+        <startId>4</startId>
+      </node>
+      <actions>
+        <wf.a.BodyInvocationAction plugin="workflow-api@1413.v2ff1a_5e720fa_"/>
+        <wf.a.TimingAction plugin="workflow-api@1413.v2ff1a_5e720fa_">
+          <startTime>1795402249101</startTime>
+        </wf.a.TimingAction>
+      </actions>
+    </Tag>
+  </entry>
+  <entry>
+    <string>8</string>
+    <Tag plugin="workflow-support@1015.v785e5a_b_b_8b_22">
+      <node class="cps.n.StepEndNode" plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+        <parentIds>
+          <string>7</string>
+        </parentIds>
+        <id>8</id>
+        <startId>3</startId>
+      </node>
+      <actions>
+        <wf.a.TimingAction plugin="workflow-api@1413.v2ff1a_5e720fa_">
+          <startTime>1795402249117</startTime>
+        </wf.a.TimingAction>
+      </actions>
+    </Tag>
+  </entry>
+  <entry>
+    <string>9</string>
+    <Tag plugin="workflow-support@1015.v785e5a_b_b_8b_22">
+      <node class="org.jenkinsci.plugins.workflow.graph.FlowEndNode" plugin="workflow-api@1413.v2ff1a_5e720fa_">
+        <parentIds>
+          <string>8</string>
+        </parentIds>
+        <id>9</id>
+        <startId>2</startId>
+        <result>
+          <name>SUCCESS</name>
+          <ordinal>0</ordinal>
+          <color>BLUE</color>
+          <completeBuild>true</completeBuild>
+        </result>
+      </node>
+      <actions>
+        <wf.a.TimingAction plugin="workflow-api@1413.v2ff1a_5e720fa_">
+          <startTime>1795402251469</startTime>
+        </wf.a.TimingAction>
+      </actions>
+    </Tag>
+  </entry>
+</linked-hash-map>

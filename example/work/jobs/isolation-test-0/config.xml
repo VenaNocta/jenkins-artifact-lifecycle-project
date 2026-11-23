@@ -1,0 +1,22 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<flow-definition plugin="workflow-job@1609.v8926e7962024">
+  <actions/>
+  <description></description>
+  <keepDependencies>false</keepDependencies>
+  <properties>
+    <org.jenkinsci.plugins.isolationctx.config.JobIsolationProperty plugin="isolation-context-plugin@1.0-v0">
+      <enabled>true</enabled>
+      <unsafeCheckoutEnabled>false</unsafeCheckoutEnabled>
+    </org.jenkinsci.plugins.isolationctx.config.JobIsolationProperty>
+  </properties>
+  <definition class="org.jenkinsci.plugins.workflow.cps.CpsFlowDefinition" plugin="workflow-cps@4391.v652b_b_b_1b_7c00">
+    <script>node(&apos;linux&apos;){
+   sh &apos;ip a&apos;
+   sh &apos;findmnt&apos;
+}
+</script>
+    <sandbox>true</sandbox>
+  </definition>
+  <triggers/>
+  <disabled>false</disabled>
+</flow-definition>

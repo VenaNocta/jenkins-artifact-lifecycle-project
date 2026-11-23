@@ -14,7 +14,7 @@ Please be adviced that we are currently reworking the project for the public rel
 The rework currently focuses on clear improvements in configurability and modularity.
 The core functionality will stay mostly AS-IS, prior to the migration.
 
-The Rework is roughly 95% completed.
+The Rework is roughly 97% completed.
 
 Once our Rework-Tasks are completet we will open the Review Process with the Jenkins Community to migrate the Plugins.
 Should you wish to use the plugins beforehand you can build them as shown in the [Building Section](#building).
@@ -30,8 +30,9 @@ Should you wish to use the plugins beforehand you can build them as shown in the
 - [x] `[repo-proxy-plugin]` Switch to repackaged Netty hpi package.
 - [x] `[repo-proxy-maven-plugin]` Fix Agent-sided Port in use BUG!
 - [x] `[isolation-context-plugin]` Fix Broken Remoting-Channel BUG!
-- [ ] `[isolation-context-plugin]` Implment planned support for multiple isolation handler.
-- [ ] `[isolation-context-plugin]` Implment planned support for disabled isolation.
+- [x] `[isolation-context-plugin]` Implement planned support for multiple isolation handler.
+- [x] `[isolation-context-plugin]` Implement planned support for disabled isolation.
+- [ ] Fix all the Spot-Bugs warnings.
 - [ ] Dependency Cleanup (some projects currently have more dependencies than they actually need)
 - [x] Update all Deplendencies
 - Upstream Deplendencies:

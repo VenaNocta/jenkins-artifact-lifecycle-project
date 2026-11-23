@@ -1,0 +1,38 @@
+Started by user unknown or anonymous
+[8mha:////4LxuMI1HwIL+LJkr7YURaKDZicq2A5WJQRGsBasxprN8AAAAoh+LCAAAAAAAAP9tjTEOwjAQBM8BClpKHuFItIiK1krDC0x8GCfWnbEdkooX8TX+gCESFVvtrLSa5wtWKcKBo5UdUu8otU4GP9jS5Mixv3geZcdn2TIl9igbHBs2eJyx4YwwR1SwULBGaj0nRzbDRnX6rmuvydanHMu2V1A5c4MHCFXMWcf8hSnC9jqYxPTz/BXAFEIGsfuclm8zQVqFvQAAAA==[0m[Pipeline] Start of Pipeline
+[8mha:////4ELd+cSs4omCp9tNt3aKK9OI55LgBStihM0vJtZlTpAvAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycohUghExsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jduZBmjwAAAAA==[0m[Pipeline] node
+Running on [8mha:////4Fs5CPHhKFTU5iPx6IOlO2MRSAVjIQ6BaiqiR8weUTOrAAAAqh+LCAAAAAAAAP9b85aBtbiIQTGjNKU4P08vOT+vOD8nVc83PyU1x6OyILUoJzMv2y+/JJUBAhiZGBgqihhk0NSjKDWzXb3RdlLBUSYGJk8GtpzUvPSSDB8G5tKinBIGIZ+sxLJE/ZzEvHT94JKizLx0a6BxUmjGOUNodHsLgAyBEgZ5/eT83ILSktQi/bzigsTyPFUjl6L85OxKSyDDwFAfABvk1fbUAAAA[0mnspawn-rocky9-01 in /var/lib/jenkins/workspace/isolation-test-0
+[8mha:////4JYto5f3rUlEBAiBDndM4UrACF6bOYA50KbRV+4SAELWAAAApR+LCAAAAAAAAP9tjTEOwjAUQ3+KOrAycoh0gA0xsUZZOEFIQkgb/d8mKe3EibgadyBQiQlLlmxL1nu+oE4RjhQdby12HpP2vA+jK4lPFLtroIm3dOGaMFGwXNpJkrGnpUrKFhaxClYC1hZ1oOTRZdiIVt1VExS65pxj2Q4CKm8GeAAThZxVzN8yR9jeRpMIf5y/AJj7DGxXvP/86jfoP95RwAAAAA==[0m[Pipeline] {
+[8mha:////4N8LA9CbdstfTKJGVyLvaQdUwNVRKh3qcoinZc/xeTvKAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbaGWsbAmNJ0AWEZb8zwLrbuWJvJp3kLiJlZNMMm+a93rDOic4UbLcG+wdZu14DKOti0+U+lugiXu6ck2YKRguzSSpM+cFJRUDS1gDKwEbgzpQdmgLbIVXD9UGhba9lFS/o4DGdQM8gYlqLiqVL8wJdvexy4Q/z18BzLEA29ce4gdpL1fxvAAAAA==[0m[Pipeline] sh
+[ Linux-Namespace » 2827 ] Started isolated environment
++ ip a
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host proto kernel_lo 
+       valid_lft forever preferred_lft forever
+[8mha:////4K5IqnaWR7dKd06OkTUGD1j+6uVdn5n1xAiQb6sI3f+eAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbGBtjZUtoPAGyiLDkfxZYdytP5NW8g8RNrJxkknnTvNcb1jnBiZLl3mDvMGvHYxhtXXyi1N8CTdzTlWvCTMFwaSZJnTkvKKkYWMIaWAnYGNSBskNbYCu8eqg2KLTtpaT6HQU0rhvgCUxUc1GpfGFOsLuPXSb8ef4KYI4F2L72ED+qfHravAAAAA==[0m[Pipeline] sh
++ findmnt
+TARGET                                                    SOURCE                                                                                                            FSTYPE  OPTIONS
+/                                                         overlay                                                                                                           overlay rw,relatime,seclabel,lowerdir=/,upperdir=/var/lib/jenkins/workspace/isolation-test-0@overlay/upper,workdir=/var/lib/jenkins/workspace/isolation-test-0@overlay/work,uuid=on
+├─/tmp                                                    tmpfs                                                                                                             tmpfs   rw,nosuid,nodev,relatime,seclabel,size=1048576k,inode64
+├─/dev                                                    tmpfs                                                                                                             tmpfs   rw,nosuid,seclabel,size=65536k,mode=755,inode64
+│ ├─/dev/null                                             tmpfs[/null]                                                                                                      tmpfs   rw,seclabel,size=4096k,nr_inodes=65536,mode=755,inode64
+│ ├─/dev/zero                                             tmpfs[/zero]                                                                                                      tmpfs   rw,seclabel,size=4096k,nr_inodes=65536,mode=755,inode64
+│ ├─/dev/full                                             tmpfs[/full]                                                                                                      tmpfs   rw,seclabel,size=4096k,nr_inodes=65536,mode=755,inode64
+│ ├─/dev/random                                           tmpfs[/random]                                                                                                    tmpfs   rw,seclabel,size=4096k,nr_inodes=65536,mode=755,inode64
+│ ├─/dev/urandom                                          tmpfs[/urandom]                                                                                                   tmpfs   rw,seclabel,size=4096k,nr_inodes=65536,mode=755,inode64
+│ └─/dev/shm                                              tmpfs                                                                                                             tmpfs   rw,nosuid,nodev,relatime,seclabel,size=65536k,inode64
+├─/boot                                                   tmpfs                                                                                                             tmpfs   rw,relatime,seclabel,size=64k,mode=700,inode64
+├─/root                                                   tmpfs                                                                                                             tmpfs   rw,relatime,seclabel,mode=700,inode64
+├─/proc                                                   proc                                                                                                              proc    rw,relatime
+└─/var/lib/jenkins                                        tmpfs                                                                                                             tmpfs   rw,relatime,seclabel,size=65536k,mode=755,inode64
+  ├─/var/lib/jenkins/workspace/isolation-test-0           /dev/sdg1[/nspawn/rocky9-jenkins/.#machine.207eef31feb364d4/var/lib/jenkins/workspace/isolation-test-0]           btrfs   rw,relatime,seclabel,ssd,discard=async,space_cache=v2,subvolid=273,subvol=/nspawn/rocky9-jenkins/.#machine.207eef31feb364d4
+  ├─/var/lib/jenkins/workspace/isolation-test-0@tmp       /dev/sdg1[/nspawn/rocky9-jenkins/.#machine.207eef31feb364d4/var/lib/jenkins/workspace/isolation-test-0@tmp]       btrfs   rw,relatime,seclabel,ssd,discard=async,space_cache=v2,subvolid=273,subvol=/nspawn/rocky9-jenkins/.#machine.207eef31feb364d4
+  └─/var/lib/jenkins/workspace/isolation-test-0@env_cache /dev/sdg1[/nspawn/rocky9-jenkins/.#machine.207eef31feb364d4/var/lib/jenkins/workspace/isolation-test-0@env_cache] btrfs   rw,relatime,seclabel,ssd,discard=async,space_cache=v2,subvolid=273,subvol=/nspawn/rocky9-jenkins/.#machine.207eef31feb364d4
+[8mha:////4PGzK00PxDDnGRwwm5v+yb8e2Wp7jTPJZYwet4jvkXMwAAAAox+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQTbmFgYK1tC4wmQRYQl/7PAult5Iq/mHSRuYuUkk8yb5r3esM4JTpQs9wZ7h1k7HsNo6+ITpf4WaOKerlwTZgqGSzNJ6sx5QUnFwBLWwErAxqAOlB3aAlvh1UO1QaFtLyXV7yigcd0AT2CimotK5Qtzgt197DLhz/NXAHOMBdihdv8BvnU2RrwAAAA=[0m[Pipeline] }
+[ Linux-Namespace » 2827 ] Stopped isolated environment
+[8mha:////4Da69rIrXRv89SsFsKxUFkncyleW8P7Z5LbYsXIeUIV0AAAAox+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQRb2JgYK1tC4wmQRYQl/7PAult5Iq/mHSRuYuUkk8yb5r3esM4JTpQs9wZ7h1k7HsNo6+ITpf4WaOKerlwTZgqGSzNJ6sx5QUnFwBLWwErAxqAOlB3aAlvh1UO1QaFtLyXV7yigcd0AT2CimotK5Qtzgt197DLhz/NXAHOMBdihdv8BzHcCWrwAAAA=[0m[Pipeline] // node
+[8mha:////4Ic3Nqh4qQYqpyrH2/+MjlGgURwYmQsn7SitLRH1JfptAAAAoh+LCAAAAAAAAP9tjTEOAiEURD9rLGwtPQSb2BljZUtoPAGyiLDkfxZYdytP5NW8g8RNrJxkknnTvNcb1jnBiZLl3mDvMGvHYxhtXXyi1N8CTdzTlWvCTMFwaSZJnTkvKKkYWMIaWAnYGNSBskNbYCu8eqg2KLTtpaT6HQU0rhvgCUxUc1GpfGFOsLuPXSb8ef4KYI6xADvU7j/qbmUQvAAAAA==[0m[Pipeline] End of Pipeline
+Finished: SUCCESS
