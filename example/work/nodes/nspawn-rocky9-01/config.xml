@@ -1,0 +1,133 @@
+<?xml version='1.1' encoding='UTF-8'?>
+<slave>
+  <name>nspawn-rocky9-01</name>
+  <description></description>
+  <remoteFS>/var/lib/jenkins</remoteFS>
+  <numExecutors>2</numExecutors>
+  <mode>NORMAL</mode>
+  <retentionStrategy class="hudson.slaves.RetentionStrategy$Always"/>
+  <launcher class="hudson.slaves.JNLPLauncher">
+    <workDirSettings>
+      <disabled>false</disabled>
+      <internalDir>remoting</internalDir>
+      <failIfWorkDirIsMissing>false</failIfWorkDirIsMissing>
+    </workDirSettings>
+    <webSocket>false</webSocket>
+  </launcher>
+  <label>linux x86 rocky9 maven java-8 java-11 java-17 java-21</label>
+  <nodeProperties>
+    <org.jenkinsci.plugins.isolationctx.config.NodeIsolationProperty plugin="isolation-context-plugin@1.0-v0">
+      <disabled>false</disabled>
+      <isolationRuntime class="org.jenkinsci.plugins.isolationctx.config.ScriptedLnxIsolationRuntime">
+        <adminGroup>ci_wheel</adminGroup>
+        <overlayFsMounts class="linked-list">
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>nosuid</string>
+              <string>nodev</string>
+              <string>mode=1777</string>
+              <string>size=1g</string>
+            </options>
+            <type>TMPFS</type>
+            <altType>tmpfs</altType>
+            <source>tmpfs</source>
+            <destination>/tmp</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>nosuid</string>
+              <string>strictatime</string>
+              <string>mode=755</string>
+              <string>size=64m</string>
+            </options>
+            <type>TMPFS</type>
+            <altType>tmpfs</altType>
+            <source>tmpfs</source>
+            <destination>/dev</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>rbind</string>
+              <string>rw</string>
+            </options>
+            <type>BIND</type>
+            <altType>bind</altType>
+            <source>/dev/null</source>
+            <destination>/dev/null</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>rbind</string>
+              <string>rw</string>
+            </options>
+            <type>BIND</type>
+            <altType>bind</altType>
+            <source>/dev/zero</source>
+            <destination>/dev/zero</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>rbind</string>
+              <string>rw</string>
+            </options>
+            <type>BIND</type>
+            <altType>bind</altType>
+            <source>/dev/full</source>
+            <destination>/dev/full</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>rbind</string>
+              <string>rw</string>
+            </options>
+            <type>BIND</type>
+            <altType>bind</altType>
+            <source>/dev/random</source>
+            <destination>/dev/random</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>rbind</string>
+              <string>rw</string>
+            </options>
+            <type>BIND</type>
+            <altType>bind</altType>
+            <source>/dev/urandom</source>
+            <destination>/dev/urandom</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>nosuid</string>
+              <string>nodev</string>
+              <string>mode=1777</string>
+              <string>size=64m</string>
+            </options>
+            <type>TMPFS</type>
+            <altType>tmpfs</altType>
+            <source>tmpfs</source>
+            <destination>/dev/shm</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>mode=700</string>
+              <string>size=64k</string>
+            </options>
+            <type>TMPFS</type>
+            <altType>tmpfs</altType>
+            <source>tmpfs</source>
+            <destination>/boot</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+          <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+            <options class="linked-list">
+              <string>mode=700</string>
+            </options>
+            <type>TMPFS</type>
+            <altType>tmpfs</altType>
+            <source>tmpfs</source>
+            <destination>/root</destination>
+          </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
+        </overlayFsMounts>
+      </isolationRuntime>
+    </org.jenkinsci.plugins.isolationctx.config.NodeIsolationProperty>
+  </nodeProperties>
+</slave>

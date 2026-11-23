@@ -6,6 +6,8 @@
 !jobs/**
 !**/jobs/
 !**/jobs/**
+!nodes/
+!nodes/*/config.xml
 !/secrets/
 !/secrets/**
 !config.xml
