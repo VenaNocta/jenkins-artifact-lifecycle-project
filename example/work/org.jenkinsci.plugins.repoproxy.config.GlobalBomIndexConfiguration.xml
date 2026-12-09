@@ -2,12 +2,12 @@
 <org.jenkinsci.plugins.repoproxy.config.GlobalBomIndexConfiguration plugin="repo-proxy@1.0-v0">
   <sources class="list">
     <org.jenkinsci.plugins.repoproxy.config.ScmBomSource>
-      <uuid>f6c76009-14f9-4b71-af95-fc6472d4160d</uuid>
-      <name>runeduniverse&gt;sbom-collection</name>
-      <version>sbom-collection</version>
+      <uuid>59e4c59f-367b-4def-b7ab-2afdf03734a8</uuid>
+      <name>runeduniverse&gt;bom-archive</name>
+      <version>master</version>
       <scm class="jenkins.plugins.git.GitSCMSource" plugin="git@5.10.1">
         <id></id>
-        <remote>https://github.com/VenaNocta/mis-thesis-pipe-1.git</remote>
+        <remote>https://github.com/RunedUniverse/bom-archive.git</remote>
         <credentialsId></credentialsId>
         <traits>
           <jenkins.plugins.git.traits.BranchDiscoveryTrait/>
@@ -23,12 +23,12 @@
       </scm>
     </org.jenkinsci.plugins.repoproxy.config.ScmBomSource>
     <org.jenkinsci.plugins.repoproxy.config.ScmBomSource>
-      <uuid>59e4c59f-367b-4def-b7ab-2afdf03734a8</uuid>
-      <name>runeduniverse&gt;bom-archive</name>
-      <version>master</version>
+      <uuid>f6c76009-14f9-4b71-af95-fc6472d4160d</uuid>
+      <name>runeduniverse&gt;sbom-collection</name>
+      <version>sbom-collection</version>
       <scm class="jenkins.plugins.git.GitSCMSource" plugin="git@5.10.1">
         <id></id>
-        <remote>https://github.com/RunedUniverse/bom-archive.git</remote>
+        <remote>https://github.com/VenaNocta/mis-thesis-pipe-1.git</remote>
         <credentialsId></credentialsId>
         <traits>
           <jenkins.plugins.git.traits.BranchDiscoveryTrait/>
