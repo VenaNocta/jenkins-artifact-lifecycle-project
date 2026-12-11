@@ -8,12 +8,12 @@
         <org.jenkinsci.plugins.artifact.deployment.tasks.SectionTask>
           <name>Production Deploy</name>
           <requirements class="linked-list">
-            <org.jenkinsci.plugins.artifact.deployment.tasks.BlockReplayedCpsCheck/>
-            <org.jenkinsci.plugins.artifact.deployment.tasks.MatchBranchDefaultCpsCheck/>
-            <org.jenkinsci.plugins.artifact.deployment.tasks.ResultCpsCheck>
+            <org.jenkinsci.plugins.artifact.deployment.checks.BlockReplayedCpsCheck/>
+            <org.jenkinsci.plugins.artifact.deployment.checks.MatchBranchDefaultCpsCheck/>
+            <org.jenkinsci.plugins.artifact.deployment.checks.ResultCpsCheck>
               <matchType>equal</matchType>
               <value>SUCCESS</value>
-            </org.jenkinsci.plugins.artifact.deployment.tasks.ResultCpsCheck>
+            </org.jenkinsci.plugins.artifact.deployment.checks.ResultCpsCheck>
           </requirements>
           <skipOnFailedCheck>true</skipOnFailedCheck>
           <tasks class="linked-list">
