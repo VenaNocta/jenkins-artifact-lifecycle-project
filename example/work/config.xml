@@ -34,7 +34,7 @@
   <nodeProperties>
     <org.jenkinsci.plugins.isolationctx.config.NodeIsolationProperty plugin="isolation-context-plugin@1.0-v0">
       <disabled>false</disabled>
-      <isolationRuntime class="org.jenkinsci.plugins.isolationctx.config.ScriptedLnxIsolationRuntime">
+      <runtime class="org.jenkinsci.plugins.isolationctx.config.ScriptedLnxIsolationRuntime">
         <adminGroup>ci_wheel</adminGroup>
         <overlayFsMounts class="linked-list">
           <org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
@@ -152,7 +152,7 @@
             <destination>/home</destination>
           </org.jenkinsci.plugins.isolationctx.config.OciMountConfig>
         </overlayFsMounts>
-      </isolationRuntime>
+      </runtime>
     </org.jenkinsci.plugins.isolationctx.config.NodeIsolationProperty>
   </nodeProperties>
   <globalNodeProperties/>
