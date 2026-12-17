@@ -14,6 +14,7 @@
       <format>maven2</format>
       <repo>maven-thesis-testing</repo>
       <credentialId>nexus-ci-test-user</credentialId>
+      <ignoreTlsCert>true</ignoreTlsCert>
     </org.jenkinsci.plugins.artifact.deployment.repos.SonatypeNexusRepository>
   </repos>
 </org.jenkinsci.plugins.artifact.lifecycle.config.GlobalRepositoryIndex>

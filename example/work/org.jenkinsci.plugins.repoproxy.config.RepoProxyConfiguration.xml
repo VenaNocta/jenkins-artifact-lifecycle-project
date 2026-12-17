@@ -36,6 +36,7 @@
         </org.jenkinsci.plugins.repoproxy.maven.config.CyclonedxArtifactValidatorConfig>
         <org.jenkinsci.plugins.repoproxy.maven.config.DefaultPomArtifactValidatorConfig/>
       </validators>
+      <port>8000</port>
     </org.jenkinsci.plugins.repoproxy.maven.config.MvnProxyConfig>
     <org.jenkinsci.plugins.repoproxy.maven.config.MvnProxyConfig plugin="repo-proxy-maven@1.0-v0">
       <uuid>f434369f-f3b6-4293-83ba-46ad8adcfe37</uuid>
@@ -53,6 +54,7 @@
         </entry>
       </sourceMap>
       <validators class="linked-hash-set"/>
+      <port>8000</port>
     </org.jenkinsci.plugins.repoproxy.maven.config.MvnProxyConfig>
   </configs>
 </org.jenkinsci.plugins.repoproxy.config.RepoProxyConfiguration>
